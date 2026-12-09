@@ -96,7 +96,8 @@
         "R-20261209-005",
         "R-20261209-007",
         "R-20261209-009",
-        "R-20261209-012"
+        "R-20261209-012",
+        "R-20261209-021"
       ],
       "discussion_priorities": {
         "fairy": "core",
@@ -131,7 +132,8 @@
         "R-20261209-001",
         "R-20261209-004",
         "R-20261209-005",
-        "R-20261209-008"
+        "R-20261209-008",
+        "R-20261209-021"
       ],
       "discussion_priorities": {
         "steel": "core"
@@ -145,7 +147,8 @@
       "record_ids": [
         "R-20261209-001",
         "R-20261209-003",
-        "R-20261209-006"
+        "R-20261209-006",
+        "R-20261209-021"
       ],
       "discussion_priorities": {
         "dragon": "core"
@@ -202,7 +205,9 @@
         "R-20261209-001",
         "R-20261209-003",
         "R-20261209-008",
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-021",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "dragon": "core",
@@ -302,7 +307,8 @@
         "R-20261209-003",
         "R-20261209-005",
         "R-20261209-007",
-        "R-20261209-010"
+        "R-20261209-010",
+        "R-20261209-021"
       ],
       "discussion_priorities": {
         "dragon": "core",
@@ -330,7 +336,8 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-003",
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "dragon": "core",
@@ -616,7 +623,8 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-004",
-        "R-20261209-008"
+        "R-20261209-008",
+        "R-20261209-021"
       ],
       "discussion_priorities": {
         "steel": "core",
@@ -722,7 +730,8 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-004",
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "steel": "extended",
@@ -855,7 +864,8 @@
       "record_ids": [
         "R-20261209-005",
         "R-20261209-008",
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "fire": "core",
@@ -1325,7 +1335,8 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-009",
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "water": "extended",
@@ -1694,7 +1705,8 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-021"
       ],
       "discussion_priorities": {
         "dark": "core"
@@ -1814,7 +1826,8 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "flying": "core"
@@ -1826,7 +1839,8 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-014"
+        "R-20261209-014",
+        "R-20261209-023"
       ],
       "discussion_priorities": {
         "flying": "core"
@@ -2144,7 +2158,8 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-019"
+        "R-20261209-019",
+        "R-20261209-021"
       ]
     },
     {
@@ -2280,6 +2295,114 @@
       "status": "unverified",
       "record_ids": [
         "R-20261209-020"
+      ]
+    },
+    {
+      "id": "reduced_target_scope",
+      "label": "갑주·누리 고정의 초기 상대 8종 분석 범위",
+      "type": "concept",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "fire_selection_axis",
+      "label": "누리·히드런 견제형 불꽃 선출 유도축",
+      "type": "hypothesis",
+      "status": "retired",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "fire_response_redundancy",
+      "label": "불꽃 대응 수단의 과다 및 중복",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "response_concentration",
+      "label": "특정 포켓몬에 저항 수단 집중",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "fairy_attack_pressure",
+      "label": "페어리 공격축의 저항 수단 집중",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "flying_attack_pressure",
+      "label": "비행 공격축의 저항 수단 집중",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "heatran_selection_pressure",
+      "label": "히드런 선출 압박 가능성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "flying_shortlist",
+      "label": "비행 공격축 4종 후보",
+      "type": "concept",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "coverage_slot_cost",
+      "label": "히드런 대응 기술의 범용성·슬롯 기회비용",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "golisopod_flying_damage",
+      "label": "갑주무사 상대 비행 등배 결정력",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "heatran_flying_response",
+      "label": "히드런 상대 대면·후내밀기 대응",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "flying_review_depth",
+      "label": "비행 후보 추가 간이 선별 vs 심층 검토",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
       ]
     }
   ],
@@ -4297,6 +4420,237 @@
       "record_ids": [
         "R-20261209-020"
       ]
+    },
+    {
+      "id": "e_reduced_target_scope_selection_gap_supports",
+      "source": "reduced_target_scope",
+      "target": "selection_gap",
+      "relation": "supports",
+      "conditions": "상대 분석 경우의 수를 줄이기 위한 범위 지정",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "e_cinderace_fire_selection_axis_supports",
+      "source": "cinderace",
+      "target": "fire_selection_axis",
+      "relation": "supports",
+      "conditions": "화염볼·더스트슈트·무릎차기라는 사용자 예시",
+      "status": "retired",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "e_mega_blaziken_fire_selection_axis_supports",
+      "source": "mega_blaziken",
+      "target": "fire_selection_axis",
+      "relation": "supports",
+      "conditions": "불꽃 자속·칼춤 번개펀치·무릎차기라는 사용자 예시",
+      "status": "retired",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "e_mega_charizard_y_fire_selection_axis_supports",
+      "source": "mega_charizard_y",
+      "target": "fire_selection_axis",
+      "relation": "supports",
+      "conditions": "불꽃 자속·솔라빔·열사의대지라는 사용자 예시; 풍선 변수",
+      "status": "retired",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "e_fire_selection_axis_force_selection_supports",
+      "source": "fire_selection_axis",
+      "target": "force_selection",
+      "relation": "supports",
+      "conditions": "드래곤 선출 유도 초기 가설; 현 단계 폐기",
+      "status": "retired",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "e_fire_response_redundancy_fire_selection_axis_contradicts",
+      "source": "fire_response_redundancy",
+      "target": "fire_selection_axis",
+      "relation": "contradicts",
+      "conditions": "누리·히드런·라티오스·보만다·한카 등 이미 다수 대비, 특정 선출 강제 어려움",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-021"
+      ]
+    },
+    {
+      "id": "e_fire_response_redundancy_response_concentration_supports",
+      "source": "fire_response_redundancy",
+      "target": "response_concentration",
+      "relation": "supports",
+      "conditions": "다수 대응 수단을 가진 타입 대신 저항이 소수에게 집중된 공격축 탐색",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "e_fairy_attack_pressure_response_concentration_supports",
+      "source": "fairy_attack_pressure",
+      "target": "response_concentration",
+      "relation": "supports",
+      "conditions": "초기 8종 타입표에서 갑주·히드런만 페어리 반감",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "e_flying_attack_pressure_response_concentration_supports",
+      "source": "flying_attack_pressure",
+      "target": "response_concentration",
+      "relation": "supports",
+      "conditions": "초기 8종 타입표에서 히드런만 비행 반감",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "e_fairy_attack_pressure_heatran_selection_pressure_supports",
+      "source": "fairy_attack_pressure",
+      "target": "heatran_selection_pressure",
+      "relation": "supports",
+      "conditions": "갑주와 히드런에 방어 부담 집중; 실제 강제 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "e_flying_attack_pressure_heatran_selection_pressure_supports",
+      "source": "flying_attack_pressure",
+      "target": "heatran_selection_pressure",
+      "relation": "supports",
+      "conditions": "히드런 유일 비행 저항; 실제 데미지와 선출은 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "e_heatran_selection_pressure_force_selection_supports",
+      "source": "heatran_selection_pressure",
+      "target": "force_selection",
+      "relation": "supports",
+      "conditions": "고정축 갑주·누리와 함께 히드런을 선출한다면 다른 역할 포기 가능",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-022"
+      ]
+    },
+    {
+      "id": "e_flying_attack_pressure_flying_shortlist_supports",
+      "source": "flying_attack_pressure",
+      "target": "flying_shortlist",
+      "relation": "supports",
+      "conditions": "비행 등배 고화력 후보 탐색",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_flying_shortlist_golisopod_flying_damage_supports",
+      "source": "flying_shortlist",
+      "target": "golisopod_flying_damage",
+      "relation": "supports",
+      "conditions": "갑주무사에 대한 등배 공격 성능 개별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_flying_shortlist_heatran_flying_response_supports",
+      "source": "flying_shortlist",
+      "target": "heatran_flying_response",
+      "relation": "supports",
+      "conditions": "히드런에 대한 대응을 별도 검증; 직접 격파 필수 아님",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_coverage_slot_cost_heatran_flying_response_pressures",
+      "source": "coverage_slot_cost",
+      "target": "heatran_flying_response",
+      "relation": "pressures",
+      "conditions": "하이드로펌프·열사의대지 등 억지 채용에 따른 범용성 손실 우려",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_flying_shortlist_flying_review_depth_supports",
+      "source": "flying_shortlist",
+      "target": "flying_review_depth",
+      "relation": "supports",
+      "conditions": "현재 추가 가벼운 선별과 경우의 수 심층 검토 사이에서 고민 중",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_mega_skarmory_flying_shortlist_supports",
+      "source": "mega_skarmory",
+      "target": "flying_shortlist",
+      "relation": "supports",
+      "conditions": "브레이브버드 (물리); 사용자 잠정 후보, 우선순위·승패 미확정",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_mega_staraptor_flying_shortlist_supports",
+      "source": "mega_staraptor",
+      "target": "flying_shortlist",
+      "relation": "supports",
+      "conditions": "브레이브버드 (물리); 사용자 잠정 후보, 우선순위·승패 미확정",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_mega_salamence_flying_shortlist_supports",
+      "source": "mega_salamence",
+      "target": "flying_shortlist",
+      "relation": "supports",
+      "conditions": "스카이스킨 이판사판태클 (물리); 사용자 잠정 후보, 우선순위·승패 미확정",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-023"
+      ]
+    },
+    {
+      "id": "e_pelipper_flying_shortlist_supports",
+      "source": "pelipper",
+      "target": "flying_shortlist",
+      "relation": "supports",
+      "conditions": "폭풍 (특수); 사용자 잠정 후보, 우선순위·승패 미확정",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-023"
+      ]
     }
   ],
   "schema_notes": {
@@ -5379,6 +5733,57 @@
         ]
       ],
       "note": "기존 10종 표에서 발췌·합산. 타입상 약점 공략과 대면 승리를 구분."
+    },
+    "reduced_scope_fairy_flying": {
+      "record_id": "R-20261209-022",
+      "columns": [
+        "mega_golisopod",
+        "primarina",
+        "garchomp",
+        "mega_salamence",
+        "rillaboom",
+        "meowscarada",
+        "heatran",
+        "latios"
+      ],
+      "attack_rows": [
+        {
+          "type": "페어리",
+          "multipliers": [
+            0.5,
+            1,
+            2,
+            2,
+            1,
+            2,
+            0.25,
+            2
+          ],
+          "resisted": [
+            "mega_golisopod",
+            "heatran"
+          ],
+          "neutral_or_above": 6
+        },
+        {
+          "type": "비행",
+          "multipliers": [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            0.5,
+            1
+          ],
+          "resisted": [
+            "heatran"
+          ],
+          "neutral_or_above": 7
+        }
+      ],
+      "assumptions": "대화 당시 사용한 메가 이후 타입에 따른 배율. 실제 샘플, 특성·도구, 공격 결정력 및 선출률은 미반영. 타입 저항 수단과 실제 대응 수단은 별개."
     }
   },
   "party_samples": {
@@ -5923,10 +6328,17 @@
       "R-20261209-016",
       "R-20261209-018",
       "R-20261209-019",
-      "R-20261209-020"
+      "R-20261209-020",
+      "R-20261209-021",
+      "R-20261209-022",
+      "R-20261209-023"
     ],
-    "current": "selection_gap",
+    "current": "flying_shortlist",
     "priority": [
+      "flying_shortlist",
+      "golisopod_flying_damage",
+      "heatran_flying_response",
+      "flying_review_depth",
       "selection_gap",
       "force_selection",
       "selection_opportunity_cost",
@@ -5935,14 +6347,111 @@
     ],
     "conditional": [
       "physical_flying",
-      "priority_resist_axis"
+      "priority_resist_axis",
+      "fairy_attack_pressure",
+      "heatran_selection_pressure"
     ],
     "retired_or_deprioritized": [
       "ghost_center_axis",
       "coverage_first",
       "defense_bias",
-      "item_dependency"
+      "item_dependency",
+      "fire_selection_axis"
     ],
-    "notes": "독립 고스트 에이스 탐색 및 약점 조합 역탐색은 현 단계 중단; 고스트 타입의 공격 일관성 자체는 유지. 내구 편중·도구 의존은 샘플 변동과 높은 기본 체급 때문에 보편 취약점으로 채택하지 않음. 선출 강제의 실전 성립과 승리 수순은 미검증."
+    "notes": "독립 고스트 에이스 탐색 및 약점 조합 역탐색은 현 단계 중단; 고스트 타입의 공격 일관성 자체는 유지. 내구 편중·도구 의존은 샘플 변동과 높은 기본 체급 때문에 보편 취약점으로 채택하지 않음. 선출 강제의 실전 성립과 승리 수순은 미검증. 불꽃 선출 유도축도 상대가 이미 충분히 대비한다는 사용자 판단으로 폐기. 페어리·비행 저항의 집중에 주목하며 비행 4종 우선 탐색. 전역 분석 명단에서 제외한 것은 아님.",
+    "scope": {
+      "fixed": [
+        "mega_golisopod",
+        "primarina"
+      ],
+      "additional_groups": [
+        [
+          "garchomp",
+          "mega_salamence",
+          "rillaboom"
+        ],
+        [
+          "meowscarada",
+          "heatran",
+          "latios"
+        ]
+      ],
+      "record_id": "R-20261209-021",
+      "note": "경우의 수를 줄이기 위한 초기 상대 분석 범위 8종. 고정축은 분석 전제이며 실제 상대가 두 종을 반드시 선출한다는 뜻이 아님. 사용자 자신의 6마리 파티 확정도 아님."
+    },
+    "active_flying_candidates": [
+      {
+        "id": "mega_skarmory",
+        "move": "브레이브버드",
+        "category": "물리"
+      },
+      {
+        "id": "mega_staraptor",
+        "move": "브레이브버드",
+        "category": "물리"
+      },
+      {
+        "id": "mega_salamence",
+        "move": "스카이스킨 이판사판태클",
+        "category": "물리"
+      },
+      {
+        "id": "pelipper",
+        "move": "폭풍",
+        "category": "특수"
+      }
+    ],
+    "initial_flying_candidates": [
+      {
+        "id": "mega_salamence",
+        "move": "스카이스킨 이판사판태클",
+        "category": "물리"
+      },
+      {
+        "id": "mega_staraptor",
+        "move": "브레이브버드",
+        "category": "물리"
+      },
+      {
+        "id": "mega_skarmory",
+        "move": "브레이브버드",
+        "category": "물리"
+      },
+      {
+        "id": "toucannon",
+        "move": "부리캐논",
+        "category": "물리"
+      },
+      {
+        "id": "mega_charizard_y",
+        "move": "에어슬래시",
+        "category": "특수"
+      },
+      {
+        "id": "mega_dragonite",
+        "move": "에어슬래시",
+        "category": "특수"
+      },
+      {
+        "id": "pelipper",
+        "move": "폭풍",
+        "category": "특수"
+      }
+    ],
+    "excluded_from_current_flying_shortlist": [
+      {
+        "id": "mega_dragonite",
+        "reason": "히드런 대응을 위한 하이드로펌프 등 기술 채용으로 범용성 저하 우려"
+      },
+      {
+        "id": "mega_charizard_y",
+        "reason": "히드런 대응을 위한 열사의대지 등 기술 채용으로 범용성 저하 우려"
+      },
+      {
+        "id": "toucannon",
+        "reason": "히드런 대응 곤란하다는 사용자 판단"
+      }
+    ],
+    "open_decision": "네 종에서 추가로 가볍게 걸러낼지, 각 후보별 경우의 수를 따져 심층 검토할지 미결. 후보 순위 및 실제 계산 아직 확정하지 않음."
   }
 }
