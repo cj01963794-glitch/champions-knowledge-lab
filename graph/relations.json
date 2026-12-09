@@ -125,8 +125,10 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
     },
     {
       "id": "mega_mawile",
@@ -143,8 +145,10 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
     },
     {
       "id": "gholdengo",
@@ -161,8 +165,10 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
     },
     {
       "id": "mega_metagross",
@@ -179,8 +185,10 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
     },
     {
       "id": "mega_lucario",
@@ -197,8 +205,157 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
+        "R-20261209-001",
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "benefit_adoption",
+      "label": "구조적 반사이익 활용형",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
       ]
+    },
+    {
+      "id": "benefit_counter",
+      "label": "구조적 반사이익 역이용형",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
+      ]
+    },
+    {
+      "id": "team_distinction",
+      "label": "파티의 특이점 형성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
+      ]
+    },
+    {
+      "id": "garchomp",
+      "label": "한카리아스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "mega_garchomp_z",
+      "label": "메가한카리아스Z",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "mega_dragonite",
+      "label": "메가망나뇽",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "mega_latias",
+      "label": "메가라티아스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "archaludon",
+      "label": "브리두라스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "mega_charizard_x",
+      "label": "메가리자몽X",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "baxcalibur",
+      "label": "드닐레이브",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "hisuian_goodra",
+      "label": "히스이 미끄래곤",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "important"
+    },
+    {
+      "id": "dragapult",
+      "label": "드래펄트",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "optional"
+    },
+    {
+      "id": "mega_tatsugiri",
+      "label": "메가싸리용",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "optional"
+    },
+    {
+      "id": "regidrago",
+      "label": "레지드래고",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "optional"
+    },
+    {
+      "id": "mega_dragalge",
+      "label": "메가드래캄",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-003"
+      ],
+      "discussion_priority": "optional"
     }
   ],
   "edges": [
@@ -553,6 +710,50 @@
       "record_ids": [
         "R-20261209-001"
       ]
+    },
+    {
+      "id": "e_fairy_benefit_benefit_adoption_supports",
+      "source": "fairy_benefit",
+      "target": "benefit_adoption",
+      "relation": "supports",
+      "conditions": "사용자 제안의 선택적 구축 접근법; 효과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
+      ]
+    },
+    {
+      "id": "e_fairy_benefit_benefit_counter_supports",
+      "source": "fairy_benefit",
+      "target": "benefit_counter",
+      "relation": "supports",
+      "conditions": "사용자 제안의 선택적 구축 접근법; 효과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
+      ]
+    },
+    {
+      "id": "e_benefit_adoption_team_distinction_supports",
+      "source": "benefit_adoption",
+      "target": "team_distinction",
+      "relation": "supports",
+      "conditions": "사용자 제안의 선택적 구축 접근법; 효과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
+      ]
+    },
+    {
+      "id": "e_benefit_counter_team_distinction_supports",
+      "source": "benefit_counter",
+      "target": "team_distinction",
+      "relation": "supports",
+      "conditions": "사용자 제안의 선택적 구축 접근법; 효과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-002"
+      ]
     }
   ],
   "schema_notes": {
@@ -561,7 +762,8 @@
       "label",
       "type",
       "status",
-      "record_ids"
+      "record_ids",
+      "discussion_priority"
     ],
     "edge_fields": [
       "id",
@@ -597,5 +799,32 @@
       "refuted",
       "retired"
     ]
+  },
+  "discussion_scope": {
+    "dragon": {
+      "important": [
+        "garchomp",
+        "mega_garchomp_z",
+        "latios",
+        "mega_salamence",
+        "dragonite",
+        "mega_dragonite",
+        "latias",
+        "mega_latias",
+        "archaludon",
+        "mega_charizard_x",
+        "baxcalibur",
+        "hisuian_goodra",
+        "hydreigon"
+      ],
+      "optional": [
+        "dragapult",
+        "mega_tatsugiri",
+        "regidrago",
+        "mega_dragalge"
+      ],
+      "record_id": "R-20261209-003",
+      "meaning": "사용자 지정 논의 우선순위; 채용 순위나 성능 평가 아님"
+    }
   }
 }
