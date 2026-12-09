@@ -1,8 +1,560 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-09",
-  "nodes": [],
-  "edges": [],
+  "nodes": [
+    {
+      "id": "steel",
+      "label": "강철",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "dragon",
+      "label": "드래곤",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "fairy",
+      "label": "페어리",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "steel_dragon_core",
+      "label": "강철·드래곤 코어",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "meta_dominance",
+      "label": "강철·드래곤 중심 환경",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "coverage_bias",
+      "label": "범용 견제 서브웨폰 편중",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "slot_cost",
+      "label": "페어리 직접 견제 기술의 상대적 기회비용",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "fairy_benefit",
+      "label": "페어리의 구조적 반사이익",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "generalization",
+      "label": "환경 기술배치를 역이용하는 구축",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "primarina",
+      "label": "누리레느",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "water_fairy",
+      "label": "물/페어리 상성",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "physical_special",
+      "label": "물리·특수 공격 분담",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "mega_golisopod",
+      "label": "메가갑주무사",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "latios",
+      "label": "라티오스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "mega_mawile",
+      "label": "메가입치트",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "latias",
+      "label": "라티아스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "gholdengo",
+      "label": "타부자고",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "mega_salamence",
+      "label": "메가보만다",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "mega_metagross",
+      "label": "메가메타그로스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "hydreigon",
+      "label": "삼삼드래",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "mega_lucario",
+      "label": "메가루카리오",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "dragonite",
+      "label": "망나뇽",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_steel_dragon_pressures",
+      "source": "steel",
+      "target": "dragon",
+      "relation": "pressures",
+      "conditions": "드래곤 자속 반감; 단일 타입 규칙",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_steel_fairy_pressures",
+      "source": "steel",
+      "target": "fairy",
+      "relation": "pressures",
+      "conditions": "페어리 자속 반감 및 강철 자속 2배; 단일 타입",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_fairy_dragon_pressures",
+      "source": "fairy",
+      "target": "dragon",
+      "relation": "pressures",
+      "conditions": "드래곤 무효 및 페어리 자속 2배; 단일 타입",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_dragon_steel_pressures",
+      "source": "dragon",
+      "target": "steel",
+      "relation": "pressures",
+      "conditions": "지진·불꽃·격투 등 서브웨폰 의존; 세팅별 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_steel_dragon_core_meta_dominance_supports",
+      "source": "steel_dragon_core",
+      "target": "meta_dominance",
+      "relation": "supports",
+      "conditions": "사용자 가설: 체급 및 상호 보완",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_physical_special_steel_dragon_core_supports",
+      "source": "physical_special",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "공격 분류 분담; 세팅에 따라 다름",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_meta_dominance_coverage_bias_causes",
+      "source": "meta_dominance",
+      "target": "coverage_bias",
+      "relation": "causes",
+      "conditions": "지진·냉동펀치 등 기술 채용 우선순위 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_coverage_bias_slot_cost_causes",
+      "source": "coverage_bias",
+      "target": "slot_cost",
+      "relation": "causes",
+      "conditions": "4개 기술 슬롯; 독·강철 타점 범위 제한",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_slot_cost_fairy_benefit_causes",
+      "source": "slot_cost",
+      "target": "fairy_benefit",
+      "relation": "causes",
+      "conditions": "페어리 직접 약점 공격의 상대적 감소 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_water_fairy_primarina_supports",
+      "source": "water_fairy",
+      "target": "primarina",
+      "relation": "supports",
+      "conditions": "드래곤 무효, 강철 등배, 불꽃·얼음 반감",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_primarina_fairy_benefit_supports",
+      "source": "primarina",
+      "target": "fairy_benefit",
+      "relation": "supports",
+      "conditions": "누리레느의 환경 적합성 사례; 인과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_fairy_benefit_generalization_supports",
+      "source": "fairy_benefit",
+      "target": "generalization",
+      "relation": "supports",
+      "conditions": "다른 타입·포켓몬으로 확장할 연구 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_latios_mega_golisopod_complements",
+      "source": "latios",
+      "target": "mega_golisopod",
+      "relation": "complements",
+      "conditions": "불꽃·격투 저항 및 부유; 실제 갑주무사 약점 별도 확인; 사용자 예시, 후내밀기 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_golisopod_latios_complements",
+      "source": "mega_golisopod",
+      "target": "latios",
+      "relation": "complements",
+      "conditions": "강철 기반 저항 및 공격 역할 보완; 복합 타입·세팅별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_golisopod_steel_dragon_core_supports",
+      "source": "mega_golisopod",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_latios_steel_dragon_core_supports",
+      "source": "latios",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_latias_mega_mawile_complements",
+      "source": "latias",
+      "target": "mega_mawile",
+      "relation": "complements",
+      "conditions": "불꽃 저항·땅 무효; 사용자 예시, 후내밀기 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_mawile_latias_complements",
+      "source": "mega_mawile",
+      "target": "latias",
+      "relation": "complements",
+      "conditions": "강철 기반 저항 및 공격 역할 보완; 복합 타입·세팅별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_mawile_steel_dragon_core_supports",
+      "source": "mega_mawile",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_latias_steel_dragon_core_supports",
+      "source": "latias",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_salamence_gholdengo_complements",
+      "source": "mega_salamence",
+      "target": "gholdengo",
+      "relation": "complements",
+      "conditions": "불꽃 저항·땅 무효; 사용자 예시, 후내밀기 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_gholdengo_mega_salamence_complements",
+      "source": "gholdengo",
+      "target": "mega_salamence",
+      "relation": "complements",
+      "conditions": "강철 기반 저항 및 공격 역할 보완; 복합 타입·세팅별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_gholdengo_steel_dragon_core_supports",
+      "source": "gholdengo",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_salamence_steel_dragon_core_supports",
+      "source": "mega_salamence",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_hydreigon_mega_metagross_complements",
+      "source": "hydreigon",
+      "target": "mega_metagross",
+      "relation": "complements",
+      "conditions": "불꽃·악·고스트 저항·땅 무효; 사용자 예시, 후내밀기 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_metagross_hydreigon_complements",
+      "source": "mega_metagross",
+      "target": "hydreigon",
+      "relation": "complements",
+      "conditions": "강철 기반 저항 및 공격 역할 보완; 복합 타입·세팅별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_metagross_steel_dragon_core_supports",
+      "source": "mega_metagross",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_hydreigon_steel_dragon_core_supports",
+      "source": "hydreigon",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_dragonite_mega_lucario_complements",
+      "source": "dragonite",
+      "target": "mega_lucario",
+      "relation": "complements",
+      "conditions": "불꽃·격투 저항·땅 무효; 사용자 예시, 후내밀기 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_lucario_dragonite_complements",
+      "source": "mega_lucario",
+      "target": "dragonite",
+      "relation": "complements",
+      "conditions": "강철 기반 저항 및 공격 역할 보완; 복합 타입·세팅별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_mega_lucario_steel_dragon_core_supports",
+      "source": "mega_lucario",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    },
+    {
+      "id": "e_dragonite_steel_dragon_core_supports",
+      "source": "dragonite",
+      "target": "steel_dragon_core",
+      "relation": "supports",
+      "conditions": "사용자가 제시한 코어 구성원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-001"
+      ]
+    }
+  ],
   "schema_notes": {
     "node_fields": [
       "id",
