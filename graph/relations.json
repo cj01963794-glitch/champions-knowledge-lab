@@ -94,10 +94,12 @@
         "R-20261209-001",
         "R-20261209-004",
         "R-20261209-005",
-        "R-20261209-007"
+        "R-20261209-007",
+        "R-20261209-009"
       ],
       "discussion_priorities": {
-        "fairy": "core"
+        "fairy": "core",
+        "water": "core"
       }
     },
     {
@@ -126,7 +128,8 @@
       "record_ids": [
         "R-20261209-001",
         "R-20261209-004",
-        "R-20261209-005"
+        "R-20261209-005",
+        "R-20261209-008"
       ],
       "discussion_priorities": {
         "steel": "core"
@@ -180,10 +183,12 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-001",
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-011"
       ],
       "discussion_priorities": {
-        "steel": "core"
+        "steel": "core",
+        "ghost": "core"
       }
     },
     {
@@ -193,7 +198,8 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-001",
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-008"
       ],
       "discussion_priorities": {
         "dragon": "core"
@@ -287,10 +293,12 @@
       "record_ids": [
         "R-20261209-003",
         "R-20261209-005",
-        "R-20261209-007"
+        "R-20261209-007",
+        "R-20261209-010"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "ground": "core"
       }
     },
     {
@@ -299,10 +307,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-010"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "ground": "core"
       }
     },
     {
@@ -349,10 +359,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-008"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "fire": "core"
       }
     },
     {
@@ -387,10 +399,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-011"
       ],
       "discussion_priorities": {
-        "dragon": "optional"
+        "dragon": "optional",
+        "ghost": "extended"
       }
     },
     {
@@ -399,10 +413,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-009"
       ],
       "discussion_priorities": {
-        "dragon": "optional"
+        "dragon": "optional",
+        "water": "extended"
       }
     },
     {
@@ -436,10 +452,12 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-004",
-        "R-20261209-007"
+        "R-20261209-007",
+        "R-20261209-011"
       ],
       "discussion_priorities": {
-        "fairy": "core"
+        "fairy": "core",
+        "ghost": "core"
       }
     },
     {
@@ -520,10 +538,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-009"
       ],
       "discussion_priorities": {
-        "fairy": "extended"
+        "fairy": "extended",
+        "water": "extended"
       }
     },
     {
@@ -581,10 +601,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-008"
       ],
       "discussion_priorities": {
-        "steel": "core"
+        "steel": "core",
+        "fire": "core"
       }
     },
     {
@@ -617,10 +639,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-011"
       ],
       "discussion_priorities": {
-        "steel": "core"
+        "steel": "core",
+        "ghost": "core"
       }
     },
     {
@@ -701,10 +725,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-009"
       ],
       "discussion_priorities": {
-        "steel": "extended"
+        "steel": "extended",
+        "water": "extended"
       }
     },
     {
@@ -713,10 +739,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-010"
       ],
       "discussion_priorities": {
-        "steel": "optional"
+        "steel": "optional",
+        "ground": "extended"
       }
     },
     {
@@ -803,8 +831,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-005"
-      ]
+        "R-20261209-005",
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "core"
+      }
     },
     {
       "id": "cinderace",
@@ -812,8 +844,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-005"
-      ]
+        "R-20261209-005",
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "core"
+      }
     },
     {
       "id": "primarina_coverage",
@@ -993,6 +1029,617 @@
       "status": "unverified",
       "record_ids": [
         "R-20261209-007"
+      ]
+    },
+    {
+      "id": "mega_blaziken",
+      "label": "메가번치코",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "core"
+      }
+    },
+    {
+      "id": "rotom_heat",
+      "label": "히트로토무",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "core"
+      }
+    },
+    {
+      "id": "ceruledge",
+      "label": "파라블레이즈",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008",
+        "R-20261209-011"
+      ],
+      "discussion_priorities": {
+        "fire": "core",
+        "ghost": "core"
+      }
+    },
+    {
+      "id": "volcarona",
+      "label": "불카모스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "core"
+      }
+    },
+    {
+      "id": "scovillain",
+      "label": "스코빌런",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "extended"
+      }
+    },
+    {
+      "id": "mega_scovillain",
+      "label": "메가스코빌런",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "extended"
+      }
+    },
+    {
+      "id": "mega_delphox",
+      "label": "메가마폭시",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-008"
+      ],
+      "discussion_priorities": {
+        "fire": "extended"
+      }
+    },
+    {
+      "id": "basculegion",
+      "label": "대쓰여너",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009",
+        "R-20261209-011"
+      ],
+      "discussion_priorities": {
+        "water": "core",
+        "ghost": "core"
+      }
+    },
+    {
+      "id": "gyarados",
+      "label": "갸라도스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "mega_gyarados",
+      "label": "메가갸라도스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "greninja",
+      "label": "개굴닌자",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "mega_greninja",
+      "label": "메가개굴닌자",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "dondozo",
+      "label": "어써러셔",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "rotom_wash",
+      "label": "워시로토무",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "swampert",
+      "label": "대짱이",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009",
+        "R-20261209-010"
+      ],
+      "discussion_priorities": {
+        "water": "core",
+        "ground": "core"
+      }
+    },
+    {
+      "id": "mega_swampert",
+      "label": "메가대짱이",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009",
+        "R-20261209-010"
+      ],
+      "discussion_priorities": {
+        "water": "core",
+        "ground": "core"
+      }
+    },
+    {
+      "id": "milotic",
+      "label": "밀로틱",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "toxapex",
+      "label": "더시마사리",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "mega_starmie",
+      "label": "메가아쿠스타",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "hisuian_samurott",
+      "label": "히스이대검귀",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "core"
+      }
+    },
+    {
+      "id": "pelipper",
+      "label": "패리퍼",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "extended"
+      }
+    },
+    {
+      "id": "mega_blastoise",
+      "label": "메가거북왕",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "extended"
+      }
+    },
+    {
+      "id": "araquanid",
+      "label": "깨비물거미",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-009"
+      ],
+      "discussion_priorities": {
+        "water": "extended"
+      }
+    },
+    {
+      "id": "hippowdon",
+      "label": "하마돈",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-010"
+      ],
+      "discussion_priorities": {
+        "ground": "core"
+      }
+    },
+    {
+      "id": "gliscor",
+      "label": "글라이온",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-010"
+      ],
+      "discussion_priorities": {
+        "ground": "core"
+      }
+    },
+    {
+      "id": "mamoswine",
+      "label": "맘모꾸리",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-010"
+      ],
+      "discussion_priorities": {
+        "ground": "extended"
+      }
+    },
+    {
+      "id": "gengar",
+      "label": "팬텀",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-011"
+      ],
+      "discussion_priorities": {
+        "ghost": "core"
+      }
+    },
+    {
+      "id": "mega_gengar",
+      "label": "메가팬텀",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-011"
+      ],
+      "discussion_priorities": {
+        "ghost": "core"
+      }
+    },
+    {
+      "id": "skeledirge",
+      "label": "라우드본",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-011"
+      ],
+      "discussion_priorities": {
+        "ghost": "core"
+      }
+    },
+    {
+      "id": "annihilape",
+      "label": "저승갓숭",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-011"
+      ],
+      "discussion_priorities": {
+        "ghost": "extended"
+      }
+    },
+    {
+      "id": "mega_axes",
+      "label": "핵심 메가진화 3축",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-008"
+      ]
+    },
+    {
+      "id": "water",
+      "label": "물",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "ground",
+      "label": "땅",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "electric",
+      "label": "전기",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "grass",
+      "label": "풀",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "ice_coverage",
+      "label": "얼음 서브웨폰",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "water_coverage_value",
+      "label": "물의 넓은 환경 대응 범위",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "water_slot_cost",
+      "label": "풀·전기 서브웨폰의 상대적 채용 기회비용",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "water_benefit",
+      "label": "물의 구조적 반사이익",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "water_defense",
+      "label": "물의 우수한 방어상성",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "water_setup_stability",
+      "label": "물 타입 전개 에이스의 안정성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "indeedee_psychic",
+      "label": "에써르 사이코필드 전개",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "rain_setup",
+      "label": "비 전개",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "pawmot_revival",
+      "label": "빠르모트 회생의기도 전개",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "primarina_dual_benefit",
+      "label": "누리레느의 물·페어리 환경적 이점 결합",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "ground_value",
+      "label": "땅의 공격 일관성과 환경 가치",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "electric_constraint",
+      "label": "전기 타입 채용 제약",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "electric_body_limit",
+      "label": "M-D 전기 타입 고체급 개체 부족",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "stealth_rock",
+      "label": "스텔스록",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "ground_resist_constraints",
+      "label": "땅 반감·무효 대응책의 실전 제약",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "flying_bug_cycle",
+      "label": "비행·벌레의 스텔스록 사이클 부담",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "rotom_tradeoff",
+      "label": "로토무의 명중률 및 내구·화력 투자 한계",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "ground_concentration",
+      "label": "땅 채용 비중의 한카리아스·하마돈 집중",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "ground_role_specialization",
+      "label": "글라이온·대짱이의 역할 특화",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "ground_defense_limit",
+      "label": "맘모꾸리·몰드류의 방어상성 제약",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "ghost",
+      "label": "고스트",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-011"
+      ]
+    },
+    {
+      "id": "ghost_analysis_deferred",
+      "label": "고스트 환경 상호작용 분석 보류",
+      "type": "concept",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-011"
       ]
     }
   ],
@@ -1898,6 +2545,479 @@
       "record_ids": [
         "R-20261209-007"
       ]
+    },
+    {
+      "id": "e_mega_charizard_y_mega_axes_supports",
+      "source": "mega_charizard_y",
+      "target": "mega_axes",
+      "relation": "supports",
+      "conditions": "사용자 지정 환경 핵심 메가축; 상대 유불리 미정",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-008"
+      ]
+    },
+    {
+      "id": "e_mega_salamence_mega_axes_supports",
+      "source": "mega_salamence",
+      "target": "mega_axes",
+      "relation": "supports",
+      "conditions": "사용자 지정 환경 핵심 메가축; 상대 유불리 미정",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-008"
+      ]
+    },
+    {
+      "id": "e_mega_golisopod_mega_axes_supports",
+      "source": "mega_golisopod",
+      "target": "mega_axes",
+      "relation": "supports",
+      "conditions": "사용자 지정 환경 핵심 메가축; 상대 유불리 미정",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-008"
+      ]
+    },
+    {
+      "id": "e_water_steel_pressures",
+      "source": "water",
+      "target": "steel",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 강철 공격 반감, 물 공격 등배; 개별 대면 별도",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_fire_pressures",
+      "source": "water",
+      "target": "fire",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 불꽃 반감·물 2배",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_ground_pressures",
+      "source": "water",
+      "target": "ground",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 물 2배",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_ground_steel_pressures",
+      "source": "ground",
+      "target": "steel",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 땅 2배",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_ground_fire_pressures",
+      "source": "ground",
+      "target": "fire",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 땅 2배",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_ice_coverage_dragon_pressures",
+      "source": "ice_coverage",
+      "target": "dragon",
+      "relation": "pressures",
+      "conditions": "얼음 서브웨폰을 보유한 물 개체의 대응; 개별 성능 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_water_coverage_value_supports",
+      "source": "water",
+      "target": "water_coverage_value",
+      "relation": "supports",
+      "conditions": "강철 대응·불꽃/땅 견제",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_ice_coverage_water_coverage_value_supports",
+      "source": "ice_coverage",
+      "target": "water_coverage_value",
+      "relation": "supports",
+      "conditions": "드래곤 견제 범위 확대",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_fairy_complements",
+      "source": "water",
+      "target": "fairy",
+      "relation": "complements",
+      "conditions": "페어리 견제축인 강철·불꽃에 대응하는 간접 상호작용; 특정 조합 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_meta_dominance_water_slot_cost_causes",
+      "source": "meta_dominance",
+      "target": "water_slot_cost",
+      "relation": "causes",
+      "conditions": "풀·전기 서브웨폰의 상대적 범용성 부족이라는 사용자 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_slot_cost_water_benefit_causes",
+      "source": "water_slot_cost",
+      "target": "water_benefit",
+      "relation": "causes",
+      "conditions": "약점 기술 노출 감소 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_defense_water_benefit_supports",
+      "source": "water_defense",
+      "target": "water_benefit",
+      "relation": "supports",
+      "conditions": "타입 방어상성과 환경 편향의 결합",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_coverage_value_water_benefit_supports",
+      "source": "water_coverage_value",
+      "target": "water_benefit",
+      "relation": "supports",
+      "conditions": "넓은 환경 대응 범위",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_benefit_water_setup_stability_supports",
+      "source": "water_benefit",
+      "target": "water_setup_stability",
+      "relation": "supports",
+      "conditions": "물 타입이 에이스 선정의 유일한 이유는 아님",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_indeedee_psychic_mega_blastoise_supports",
+      "source": "indeedee_psychic",
+      "target": "mega_blastoise",
+      "relation": "supports",
+      "conditions": "사용자 제시 전개 사례",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_rain_setup_mega_swampert_supports",
+      "source": "rain_setup",
+      "target": "mega_swampert",
+      "relation": "supports",
+      "conditions": "사용자 제시 전개 사례",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_pawmot_revival_basculegion_supports",
+      "source": "pawmot_revival",
+      "target": "basculegion",
+      "relation": "supports",
+      "conditions": "사용자 제시 전개 사례",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_mega_blastoise_water_setup_stability_supports",
+      "source": "mega_blastoise",
+      "target": "water_setup_stability",
+      "relation": "supports",
+      "conditions": "전개 에이스 사례; 인과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_mega_swampert_water_setup_stability_supports",
+      "source": "mega_swampert",
+      "target": "water_setup_stability",
+      "relation": "supports",
+      "conditions": "전개 에이스 사례; 인과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_basculegion_water_setup_stability_supports",
+      "source": "basculegion",
+      "target": "water_setup_stability",
+      "relation": "supports",
+      "conditions": "전개 에이스 사례; 인과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_fairy_benefit_primarina_dual_benefit_supports",
+      "source": "fairy_benefit",
+      "target": "primarina_dual_benefit",
+      "relation": "supports",
+      "conditions": "AI 확장 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_water_benefit_primarina_dual_benefit_supports",
+      "source": "water_benefit",
+      "target": "primarina_dual_benefit",
+      "relation": "supports",
+      "conditions": "AI 확장 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_primarina_dual_benefit_primarina_supports",
+      "source": "primarina_dual_benefit",
+      "target": "primarina",
+      "relation": "supports",
+      "conditions": "AI 확장 가설; 인과 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-009"
+      ]
+    },
+    {
+      "id": "e_ground_electric_pressures",
+      "source": "ground",
+      "target": "electric",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 전기 무효·땅 2배",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_electric_water_pressures",
+      "source": "electric",
+      "target": "water",
+      "relation": "pressures",
+      "conditions": "단일 타입 기준 전기 2배",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_ground_ground_value_supports",
+      "source": "ground",
+      "target": "ground_value",
+      "relation": "supports",
+      "conditions": "강철·불꽃 동시 견제 및 공격 일관성",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_ground_value_garchomp_meta_supports",
+      "source": "ground_value",
+      "target": "garchomp_meta",
+      "relation": "supports",
+      "conditions": "땅과 드래곤의 환경 가치 결합",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_stealth_rock_flying_bug_cycle_causes",
+      "source": "stealth_rock",
+      "target": "flying_bug_cycle",
+      "relation": "causes",
+      "conditions": "바위 약점 개체의 반복 교체 부담; 실제 세팅별 확인",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_flying_bug_cycle_ground_resist_constraints_supports",
+      "source": "flying_bug_cycle",
+      "target": "ground_resist_constraints",
+      "relation": "supports",
+      "conditions": "땅 저항/무효와 실전 후내밀기 차이",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_rotom_tradeoff_ground_resist_constraints_supports",
+      "source": "rotom_tradeoff",
+      "target": "ground_resist_constraints",
+      "relation": "supports",
+      "conditions": "사용자 관찰",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_ground_resist_constraints_garchomp_meta_supports",
+      "source": "ground_resist_constraints",
+      "target": "garchomp_meta",
+      "relation": "supports",
+      "conditions": "삼삼드래·라티오스 도구 의존, 풀 후보 부족 등",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_garchomp_meta_electric_constraint_causes",
+      "source": "garchomp_meta",
+      "target": "electric_constraint",
+      "relation": "causes",
+      "conditions": "한카리아스에 쉽게 막히는 전기 개체들",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_electric_body_limit_electric_constraint_supports",
+      "source": "electric_body_limit",
+      "target": "electric_constraint",
+      "relation": "supports",
+      "conditions": "M-D 개체 체급 한계 관찰",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_electric_constraint_water_benefit_causes",
+      "source": "electric_constraint",
+      "target": "water_benefit",
+      "relation": "causes",
+      "conditions": "물의 천적 채용 제한 가설",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_garchomp_ground_concentration_supports",
+      "source": "garchomp",
+      "target": "ground_concentration",
+      "relation": "supports",
+      "conditions": "사용자 관찰; 점유율 미조회",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_hippowdon_ground_concentration_supports",
+      "source": "hippowdon",
+      "target": "ground_concentration",
+      "relation": "supports",
+      "conditions": "사용자 관찰; 점유율 미조회",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_gliscor_ground_role_specialization_supports",
+      "source": "gliscor",
+      "target": "ground_role_specialization",
+      "relation": "supports",
+      "conditions": "막이 사이클 요원",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_swampert_ground_role_specialization_supports",
+      "source": "swampert",
+      "target": "ground_role_specialization",
+      "relation": "supports",
+      "conditions": "비 에이스 계열/기점 마련 역할",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_mamoswine_ground_defense_limit_supports",
+      "source": "mamoswine",
+      "target": "ground_defense_limit",
+      "relation": "supports",
+      "conditions": "방어상성 한계 관찰",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
+    },
+    {
+      "id": "e_excadrill_ground_defense_limit_supports",
+      "source": "excadrill",
+      "target": "ground_defense_limit",
+      "relation": "supports",
+      "conditions": "방어상성 한계 관찰",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-010"
+      ]
     }
   ],
   "schema_notes": {
@@ -2026,11 +3146,127 @@
         "tinkaton",
         "orthworm"
       ]
+    },
+    "fire": {
+      "record_id": "R-20261209-008",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "heatran",
+        "mega_charizard_y",
+        "mega_charizard_x",
+        "cinderace",
+        "mega_blaziken",
+        "rotom_heat",
+        "ceruledge",
+        "volcarona"
+      ],
+      "extended": [
+        "scovillain",
+        "mega_scovillain",
+        "mega_delphox"
+      ],
+      "optional": []
+    },
+    "water": {
+      "record_id": "R-20261209-009",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "primarina",
+        "basculegion",
+        "gyarados",
+        "mega_gyarados",
+        "greninja",
+        "mega_greninja",
+        "dondozo",
+        "rotom_wash",
+        "swampert",
+        "mega_swampert",
+        "milotic",
+        "toxapex",
+        "mega_starmie",
+        "hisuian_samurott"
+      ],
+      "extended": [
+        "pelipper",
+        "empoleon",
+        "mega_tatsugiri",
+        "azumarill",
+        "mega_blastoise",
+        "araquanid"
+      ],
+      "optional": []
+    },
+    "ground": {
+      "record_id": "R-20261209-010",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "garchomp",
+        "mega_garchomp_z",
+        "hippowdon",
+        "gliscor",
+        "swampert",
+        "mega_swampert"
+      ],
+      "extended": [
+        "mamoswine",
+        "excadrill"
+      ],
+      "optional": []
+    },
+    "ghost": {
+      "record_id": "R-20261209-011",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "mimikyu",
+        "basculegion",
+        "gholdengo",
+        "aegislash",
+        "gengar",
+        "mega_gengar",
+        "ceruledge",
+        "skeledirge"
+      ],
+      "extended": [
+        "dragapult",
+        "annihilape"
+      ],
+      "optional": [],
+      "analysis_status": "deferred",
+      "reason": "사용자 판단: 환경에 덜 의존하고 여러 환경에서 1인분 이상 역할 수행 가능한 개체들로 보이며, 구체적 환경 상호작용 논의는 아직 이르므로 보류. 검증되지 않은 관찰."
     }
   },
   "discussion_priority_labels": {
     "core": "핵심 분석 대상",
     "extended": "확장 분석 대상",
     "optional": "선택 분석 대상"
+  },
+  "environment_axes": {
+    "active": [
+      "steel",
+      "dragon",
+      "fairy",
+      "fire",
+      "water",
+      "ground"
+    ],
+    "mediators": [
+      "electric",
+      "grass",
+      "ice_coverage"
+    ],
+    "deferred": [
+      "ghost"
+    ],
+    "mega_axes": [
+      "mega_charizard_y",
+      "mega_salamence",
+      "mega_golisopod"
+    ],
+    "record_ids": [
+      "R-20261209-008",
+      "R-20261209-009",
+      "R-20261209-010",
+      "R-20261209-011"
+    ]
   }
 }
