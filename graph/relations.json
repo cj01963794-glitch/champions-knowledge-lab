@@ -95,7 +95,8 @@
         "R-20261209-004",
         "R-20261209-005",
         "R-20261209-007",
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-012"
       ],
       "discussion_priorities": {
         "fairy": "core",
@@ -108,7 +109,8 @@
       "type": "concept",
       "status": "verified",
       "record_ids": [
-        "R-20261209-001"
+        "R-20261209-001",
+        "R-20261209-012"
       ]
     },
     {
@@ -199,10 +201,12 @@
       "record_ids": [
         "R-20261209-001",
         "R-20261209-003",
-        "R-20261209-008"
+        "R-20261209-008",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "flying": "core"
       }
     },
     {
@@ -225,10 +229,12 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-001",
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "dark": "core"
       }
     },
     {
@@ -252,10 +258,12 @@
       "record_ids": [
         "R-20261209-001",
         "R-20261209-003",
-        "R-20261209-007"
+        "R-20261209-007",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "flying": "core"
       }
     },
     {
@@ -321,10 +329,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "dragon": "core"
+        "dragon": "core",
+        "flying": "core"
       }
     },
     {
@@ -478,10 +488,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "fairy": "core"
+        "fairy": "core",
+        "flying": "core"
       }
     },
     {
@@ -514,10 +526,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "fairy": "extended"
+        "fairy": "extended",
+        "dark": "core"
       }
     },
     {
@@ -615,10 +629,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "steel": "core"
+        "steel": "core",
+        "flying": "core"
       }
     },
     {
@@ -653,10 +669,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "steel": "core"
+        "steel": "core",
+        "dark": "core"
       }
     },
     {
@@ -689,10 +707,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "steel": "extended"
+        "steel": "extended",
+        "flying": "core"
       }
     },
     {
@@ -701,10 +721,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-004"
+        "R-20261209-004",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "steel": "extended"
+        "steel": "extended",
+        "flying": "core"
       }
     },
     {
@@ -832,10 +854,12 @@
       "status": "observed",
       "record_ids": [
         "R-20261209-005",
-        "R-20261209-008"
+        "R-20261209-008",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "fire": "core"
+        "fire": "core",
+        "flying": "core"
       }
     },
     {
@@ -875,7 +899,8 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-006"
+        "R-20261209-006",
+        "R-20261209-012"
       ]
     },
     {
@@ -1049,10 +1074,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-008"
+        "R-20261209-008",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "fire": "core"
+        "fire": "core",
+        "electric": "core"
       }
     },
     {
@@ -1137,10 +1164,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "core"
+        "water": "core",
+        "flying": "core"
       }
     },
     {
@@ -1149,10 +1178,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "core"
+        "water": "core",
+        "dark": "core"
       }
     },
     {
@@ -1161,10 +1192,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "core"
+        "water": "core",
+        "dark": "core"
       }
     },
     {
@@ -1173,10 +1206,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "core"
+        "water": "core",
+        "dark": "core"
       }
     },
     {
@@ -1197,10 +1232,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "core"
+        "water": "core",
+        "electric": "core"
       }
     },
     {
@@ -1273,10 +1310,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "core"
+        "water": "core",
+        "dark": "core"
       }
     },
     {
@@ -1285,10 +1324,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "water": "extended"
+        "water": "extended",
+        "flying": "core"
       }
     },
     {
@@ -1333,10 +1374,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-010"
+        "R-20261209-010",
+        "R-20261209-014"
       ],
       "discussion_priorities": {
-        "ground": "core"
+        "ground": "core",
+        "flying": "core"
       }
     },
     {
@@ -1432,7 +1475,8 @@
       "type": "concept",
       "status": "verified",
       "record_ids": [
-        "R-20261209-009"
+        "R-20261209-009",
+        "R-20261209-014"
       ]
     },
     {
@@ -1630,16 +1674,270 @@
       "type": "concept",
       "status": "verified",
       "record_ids": [
-        "R-20261209-011"
+        "R-20261209-011",
+        "R-20261209-013"
       ]
     },
     {
       "id": "ghost_analysis_deferred",
       "label": "고스트 환경 상호작용 분석 보류",
       "type": "concept",
+      "status": "retired",
+      "record_ids": [
+        "R-20261209-011",
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "meowscarada",
+      "label": "마스카나",
+      "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-011"
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "dark": "core"
+      }
+    },
+    {
+      "id": "tyranitar",
+      "label": "마기라스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "dark": "core"
+      }
+    },
+    {
+      "id": "mega_tyranitar",
+      "label": "메가마기라스",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "dark": "core"
+      }
+    },
+    {
+      "id": "umbreon",
+      "label": "블래키",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "dark": "core"
+      }
+    },
+    {
+      "id": "mega_absol",
+      "label": "메가앱솔",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "dark": "core"
+      }
+    },
+    {
+      "id": "regieleki",
+      "label": "레지에레키",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "electric": "core"
+      }
+    },
+    {
+      "id": "mega_raichu_y",
+      "label": "메가라이츄Y",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "electric": "core"
+      }
+    },
+    {
+      "id": "pawmot",
+      "label": "빠르모트",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "electric": "core"
+      }
+    },
+    {
+      "id": "bellibolt",
+      "label": "찌리배리",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "electric": "core"
+      }
+    },
+    {
+      "id": "staraptor",
+      "label": "찌르호크",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "flying": "core"
+      }
+    },
+    {
+      "id": "mega_staraptor",
+      "label": "메가찌르호크",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "flying": "core"
+      }
+    },
+    {
+      "id": "toucannon",
+      "label": "왕큰부리",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-014"
+      ],
+      "discussion_priorities": {
+        "flying": "core"
+      }
+    },
+    {
+      "id": "role_floor",
+      "label": "역할 수행 하한선(저점)",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "role_ceiling",
+      "label": "역할 수행 상한선(고점)",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "role_variance",
+      "label": "상대별 역할 수행 편차",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "primarina_floor",
+      "label": "누리레느의 높은 역할 수행 하한선 가설",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "alternative_floor",
+      "label": "누리레느와 유사한 저점의 대체 후보 탐색 가능성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "meta_acceptance",
+      "label": "누리레느 채용·다른 슬롯에서 특이점 형성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "ten_core_matchups",
+      "label": "대표 강철·드래곤 5코어 10종 방어상성",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "ghost_consistency",
+      "label": "고스트 공격 일관성",
+      "type": "concept",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "ghost_floor",
+      "label": "고스트 공격 일관성을 통한 저점 확보 가능성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "ghost_ceiling",
+      "label": "고스트 약점 및 연속 돌파를 통한 고점 가능성",
+      "type": "hypothesis",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "dark",
+      "label": "악",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-014"
+      ]
+    },
+    {
+      "id": "flying",
+      "label": "비행",
+      "type": "concept",
+      "status": "verified",
+      "record_ids": [
+        "R-20261209-014"
       ]
     }
   ],
@@ -3018,6 +3316,171 @@
       "record_ids": [
         "R-20261209-010"
       ]
+    },
+    {
+      "id": "e_water_fairy_primarina_floor_supports",
+      "source": "water_fairy",
+      "target": "primarina_floor",
+      "relation": "supports",
+      "conditions": "드래곤 무효와 페어리 견제, 물 자속으로 강철에 압박; 실제 10종 상대 미검증",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_primarina_primarina_floor_supports",
+      "source": "primarina",
+      "target": "primarina_floor",
+      "relation": "supports",
+      "conditions": "사용자 평가: 10종 상대로 최소 0.9인분이라는 정성적 표현",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_primarina_floor_role_floor_supports",
+      "source": "primarina_floor",
+      "target": "role_floor",
+      "relation": "supports",
+      "conditions": "역할 하한선 관점",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_role_floor_selection_constraint_contradicts",
+      "source": "role_floor",
+      "target": "selection_constraint",
+      "relation": "contradicts",
+      "conditions": "높은 저점은 선출 부담을 줄일 가능성; 개별 검증 필요",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_role_variance_role_floor_supports",
+      "source": "role_variance",
+      "target": "role_floor",
+      "relation": "supports",
+      "conditions": "상대별 편차와 하한선의 비교; AI 정리",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_primarina_floor_alternative_floor_supports",
+      "source": "primarina_floor",
+      "target": "alternative_floor",
+      "relation": "supports",
+      "conditions": "사용자 혼잣말에서 나온 열린 가능성; 후보 탐색 요청 아님",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_primarina_floor_meta_acceptance_supports",
+      "source": "primarina_floor",
+      "target": "meta_acceptance",
+      "relation": "supports",
+      "conditions": "사용자 혼잣말에서 나온 열린 가능성; 채용 결정 아님",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_alternative_floor_team_distinction_supports",
+      "source": "alternative_floor",
+      "target": "team_distinction",
+      "relation": "supports",
+      "conditions": "대체 후보를 통한 차별화 가능성",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_meta_acceptance_team_distinction_supports",
+      "source": "meta_acceptance",
+      "target": "team_distinction",
+      "relation": "supports",
+      "conditions": "누리레느 채용 시 다른 구성원에서 차별화 가능성",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-012"
+      ]
+    },
+    {
+      "id": "e_ten_core_matchups_ghost_consistency_supports",
+      "source": "ten_core_matchups",
+      "target": "ghost_consistency",
+      "relation": "supports",
+      "conditions": "가정된 방어상성표 기준 9/10 등배 이상, 4/10 약점; 실제 세팅별 승패 아님",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "e_ghost_consistency_ghost_floor_supports",
+      "source": "ghost_consistency",
+      "target": "ghost_floor",
+      "relation": "supports",
+      "conditions": "교체 시 반감 이하로 막힐 가능성이 낮아 저점 확보 가능성",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "e_ghost_consistency_ghost_ceiling_supports",
+      "source": "ghost_consistency",
+      "target": "ghost_ceiling",
+      "relation": "supports",
+      "conditions": "약점 타격과 높은 등배 일관성으로 고점 가능성",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "e_ghost_consistency_backline_pressure_supports",
+      "source": "ghost_consistency",
+      "target": "backline_pressure",
+      "relation": "supports",
+      "conditions": "상대 교체에 공격 일관성을 유지할 여지",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "e_ghost_floor_role_floor_supports",
+      "source": "ghost_floor",
+      "target": "role_floor",
+      "relation": "supports",
+      "conditions": "실제 화력·행동권·내구·상대 견제 수단에 의존",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
+    },
+    {
+      "id": "e_ghost_ceiling_role_ceiling_supports",
+      "source": "ghost_ceiling",
+      "target": "role_ceiling",
+      "relation": "supports",
+      "conditions": "실제 수순 및 개체 성능에 의존",
+      "status": "unverified",
+      "record_ids": [
+        "R-20261209-013"
+      ]
     }
   ],
   "schema_notes": {
@@ -3231,8 +3694,75 @@
         "annihilape"
       ],
       "optional": [],
-      "analysis_status": "deferred",
-      "reason": "사용자 판단: 환경에 덜 의존하고 여러 환경에서 1인분 이상 역할 수행 가능한 개체들로 보이며, 구체적 환경 상호작용 논의는 아직 이르므로 보류. 검증되지 않은 관찰."
+      "analysis_status": "active",
+      "reason": "대표 강철·드래곤 10종에 대한 고스트 공격 일관성에 주목하여 분석 재개. 저점 확보·고점 창출 가능성 탐구.",
+      "history": [
+        {
+          "record_id": "R-20261209-011",
+          "analysis_status": "deferred",
+          "reason": "사용자 판단: 환경에 덜 의존하고 여러 환경에서 1인분 이상 역할 수행 가능한 개체들로 보이며, 구체적 환경 상호작용 논의는 아직 이르므로 보류. 검증되지 않은 관찰."
+        }
+      ],
+      "status_record_id": "R-20261209-013"
+    },
+    "dark": {
+      "record_id": "R-20261209-014",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "meowscarada",
+        "mega_gyarados",
+        "greninja",
+        "mega_greninja",
+        "tyranitar",
+        "mega_tyranitar",
+        "kingambit",
+        "umbreon",
+        "grimmsnarl",
+        "hydreigon",
+        "hisuian_samurott",
+        "mega_absol"
+      ],
+      "extended": [],
+      "optional": [],
+      "analysis_status": "pending"
+    },
+    "electric": {
+      "record_id": "R-20261209-014",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "regieleki",
+        "rotom_wash",
+        "rotom_heat",
+        "mega_raichu_y",
+        "pawmot",
+        "bellibolt"
+      ],
+      "extended": [],
+      "optional": [],
+      "analysis_status": "pending"
+    },
+    "flying": {
+      "record_id": "R-20261209-014",
+      "meaning": "사용자 지정 논의 우선순위; 성능 또는 채용 추천 순위 아님",
+      "core": [
+        "mega_salamence",
+        "dragonite",
+        "mega_dragonite",
+        "corviknight",
+        "gliscor",
+        "mega_charizard_y",
+        "gyarados",
+        "staraptor",
+        "mega_staraptor",
+        "mega_clefable",
+        "skarmory",
+        "mega_skarmory",
+        "pelipper",
+        "toucannon"
+      ],
+      "extended": [],
+      "optional": [],
+      "analysis_status": "pending"
     }
   },
   "discussion_priority_labels": {
@@ -3247,16 +3777,14 @@
       "fairy",
       "fire",
       "water",
-      "ground"
+      "ground",
+      "ghost"
     ],
     "mediators": [
-      "electric",
       "grass",
       "ice_coverage"
     ],
-    "deferred": [
-      "ghost"
-    ],
+    "deferred": [],
     "mega_axes": [
       "mega_charizard_y",
       "mega_salamence",
@@ -3266,7 +3794,478 @@
       "R-20261209-008",
       "R-20261209-009",
       "R-20261209-010",
-      "R-20261209-011"
-    ]
+      "R-20261209-011",
+      "R-20261209-012",
+      "R-20261209-013",
+      "R-20261209-014"
+    ],
+    "secondary": [
+      "dark",
+      "electric",
+      "flying"
+    ],
+    "secondary_note": "전기는 차선 분석군으로 승격하되 기존 땅·물 간 매개 관계 유지. 악·전기·비행의 신규 환경적 역할은 미정."
+  },
+  "type_matchup_tables": {
+    "steel_dragon_ten": {
+      "record_id": "R-20261209-013",
+      "columns": [
+        {
+          "id": "mega_golisopod",
+          "assumed_types": "벌레/강철",
+          "levitate": false
+        },
+        {
+          "id": "mega_mawile",
+          "assumed_types": "강철/페어리",
+          "levitate": false
+        },
+        {
+          "id": "gholdengo",
+          "assumed_types": "강철/고스트",
+          "levitate": false
+        },
+        {
+          "id": "mega_metagross",
+          "assumed_types": "강철/에스퍼",
+          "levitate": false
+        },
+        {
+          "id": "mega_lucario",
+          "assumed_types": "격투/강철",
+          "levitate": false
+        },
+        {
+          "id": "latios",
+          "assumed_types": "드래곤/에스퍼",
+          "levitate": true
+        },
+        {
+          "id": "latias",
+          "assumed_types": "드래곤/에스퍼",
+          "levitate": true
+        },
+        {
+          "id": "mega_salamence",
+          "assumed_types": "드래곤/비행",
+          "levitate": false
+        },
+        {
+          "id": "hydreigon",
+          "assumed_types": "악/드래곤",
+          "levitate": true
+        },
+        {
+          "id": "dragonite",
+          "assumed_types": "드래곤/비행",
+          "levitate": false
+        }
+      ],
+      "pairs": [
+        [
+          "mega_golisopod",
+          "latios"
+        ],
+        [
+          "mega_mawile",
+          "latias"
+        ],
+        [
+          "gholdengo",
+          "mega_salamence"
+        ],
+        [
+          "mega_metagross",
+          "hydreigon"
+        ],
+        [
+          "mega_lucario",
+          "dragonite"
+        ]
+      ],
+      "attack_rows": [
+        {
+          "type": "노말",
+          "multipliers": [
+            0.5,
+            0.5,
+            0,
+            0.5,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "불꽃",
+          "multipliers": [
+            4,
+            2,
+            2,
+            2,
+            2,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "type": "물",
+          "multipliers": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "type": "전기",
+          "multipliers": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0.5,
+            0.5,
+            1,
+            0.5,
+            1
+          ]
+        },
+        {
+          "type": "풀",
+          "multipliers": [
+            0.25,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.25,
+            0.5,
+            0.25
+          ]
+        },
+        {
+          "type": "얼음",
+          "multipliers": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            2,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "type": "격투",
+          "multipliers": [
+            1,
+            1,
+            0,
+            1,
+            2,
+            0.5,
+            0.5,
+            0.5,
+            2,
+            0.5
+          ]
+        },
+        {
+          "type": "독",
+          "multipliers": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "땅",
+          "multipliers": [
+            1,
+            2,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "비행",
+          "multipliers": [
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "에스퍼",
+          "multipliers": [
+            0.5,
+            0.5,
+            0.5,
+            0.25,
+            1,
+            0.5,
+            0.5,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "type": "벌레",
+          "multipliers": [
+            0.5,
+            0.25,
+            0.25,
+            1,
+            0.25,
+            2,
+            2,
+            0.5,
+            2,
+            0.5
+          ]
+        },
+        {
+          "type": "바위",
+          "multipliers": [
+            1,
+            0.5,
+            0.5,
+            0.5,
+            0.25,
+            1,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "type": "고스트",
+          "multipliers": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            0.5,
+            1
+          ]
+        },
+        {
+          "type": "드래곤",
+          "multipliers": [
+            0.5,
+            0,
+            0.5,
+            0.5,
+            0.5,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "type": "악",
+          "multipliers": [
+            1,
+            0.5,
+            2,
+            2,
+            0.5,
+            2,
+            2,
+            1,
+            0.5,
+            1
+          ]
+        },
+        {
+          "type": "강철",
+          "multipliers": [
+            0.5,
+            1,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "페어리",
+          "multipliers": [
+            0.5,
+            0.5,
+            0.5,
+            0.5,
+            1,
+            2,
+            2,
+            2,
+            4,
+            2
+          ]
+        }
+      ],
+      "counts": [
+        {
+          "type": "노말",
+          "weak": 0,
+          "neutral": 5,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "불꽃",
+          "weak": 5,
+          "neutral": 0,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "물",
+          "weak": 0,
+          "neutral": 5,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "전기",
+          "weak": 0,
+          "neutral": 7,
+          "resisted_or_immune": 3
+        },
+        {
+          "type": "풀",
+          "weak": 0,
+          "neutral": 0,
+          "resisted_or_immune": 10
+        },
+        {
+          "type": "얼음",
+          "weak": 5,
+          "neutral": 0,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "격투",
+          "weak": 2,
+          "neutral": 3,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "독",
+          "weak": 0,
+          "neutral": 5,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "땅",
+          "weak": 4,
+          "neutral": 1,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "비행",
+          "weak": 0,
+          "neutral": 7,
+          "resisted_or_immune": 3
+        },
+        {
+          "type": "에스퍼",
+          "weak": 0,
+          "neutral": 3,
+          "resisted_or_immune": 7
+        },
+        {
+          "type": "벌레",
+          "weak": 3,
+          "neutral": 1,
+          "resisted_or_immune": 6
+        },
+        {
+          "type": "바위",
+          "weak": 2,
+          "neutral": 4,
+          "resisted_or_immune": 4
+        },
+        {
+          "type": "고스트",
+          "weak": 4,
+          "neutral": 5,
+          "resisted_or_immune": 1
+        },
+        {
+          "type": "드래곤",
+          "weak": 5,
+          "neutral": 0,
+          "resisted_or_immune": 5
+        },
+        {
+          "type": "악",
+          "weak": 4,
+          "neutral": 3,
+          "resisted_or_immune": 3
+        },
+        {
+          "type": "강철",
+          "weak": 0,
+          "neutral": 6,
+          "resisted_or_immune": 4
+        },
+        {
+          "type": "페어리",
+          "weak": 5,
+          "neutral": 1,
+          "resisted_or_immune": 4
+        }
+      ],
+      "assumptions": "대화에서 사용한 메가 이후 복합 타입 및 부유 3종을 가정한 타입표 산출값. 멀티스케일 등 조건부 특성 제외. 최신 M-D 폼/특성 외부 재검증 및 실전 계산 없음."
+    }
   }
 }
