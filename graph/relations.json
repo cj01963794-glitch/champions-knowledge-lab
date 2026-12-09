@@ -89,8 +89,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "core"
+      }
     },
     {
       "id": "water_fairy",
@@ -116,8 +120,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
     },
     {
       "id": "latios",
@@ -128,7 +136,9 @@
         "R-20261209-001",
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "mega_mawile",
@@ -136,8 +146,13 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended",
+        "steel": "core"
+      }
     },
     {
       "id": "latias",
@@ -148,7 +163,9 @@
         "R-20261209-001",
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "gholdengo",
@@ -156,8 +173,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
     },
     {
       "id": "mega_salamence",
@@ -168,7 +189,9 @@
         "R-20261209-001",
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "mega_metagross",
@@ -176,8 +199,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
     },
     {
       "id": "hydreigon",
@@ -188,7 +215,9 @@
         "R-20261209-001",
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "mega_lucario",
@@ -196,8 +225,12 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-001"
-      ]
+        "R-20261209-001",
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
     },
     {
       "id": "dragonite",
@@ -208,7 +241,9 @@
         "R-20261209-001",
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "benefit_adoption",
@@ -245,7 +280,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "mega_garchomp_z",
@@ -255,7 +292,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "mega_dragonite",
@@ -265,7 +304,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "mega_latias",
@@ -275,7 +316,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "archaludon",
@@ -283,9 +326,13 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-004"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core",
+        "steel": "core"
+      }
     },
     {
       "id": "mega_charizard_x",
@@ -295,7 +342,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "baxcalibur",
@@ -305,7 +354,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core"
+      }
     },
     {
       "id": "hisuian_goodra",
@@ -313,9 +364,13 @@
       "type": "pokemon",
       "status": "observed",
       "record_ids": [
-        "R-20261209-003"
+        "R-20261209-003",
+        "R-20261209-004"
       ],
-      "discussion_priority": "important"
+      "discussion_priorities": {
+        "dragon": "core",
+        "steel": "core"
+      }
     },
     {
       "id": "dragapult",
@@ -325,7 +380,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "optional"
+      "discussion_priorities": {
+        "dragon": "optional"
+      }
     },
     {
       "id": "mega_tatsugiri",
@@ -335,7 +392,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "optional"
+      "discussion_priorities": {
+        "dragon": "optional"
+      }
     },
     {
       "id": "regidrago",
@@ -345,7 +404,9 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "optional"
+      "discussion_priorities": {
+        "dragon": "optional"
+      }
     },
     {
       "id": "mega_dragalge",
@@ -355,7 +416,322 @@
       "record_ids": [
         "R-20261209-003"
       ],
-      "discussion_priority": "optional"
+      "discussion_priorities": {
+        "dragon": "optional"
+      }
+    },
+    {
+      "id": "mimikyu",
+      "label": "따라큐",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "core"
+      }
+    },
+    {
+      "id": "mega_floette",
+      "label": "메가플라엣테",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "core"
+      }
+    },
+    {
+      "id": "mega_clefable",
+      "label": "메가픽시",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "core"
+      }
+    },
+    {
+      "id": "mega_meganium",
+      "label": "메가메가니움",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "alolan_ninetales",
+      "label": "알로라 나인테일",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "grimmsnarl",
+      "label": "오롱털",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "sylveon",
+      "label": "님피아",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "azumarill",
+      "label": "마릴리",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "hatterene",
+      "label": "브리무음",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "mega_gardevoir",
+      "label": "메가가디안",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "extended"
+      }
+    },
+    {
+      "id": "whimsicott",
+      "label": "엘풍",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "optional"
+      }
+    },
+    {
+      "id": "tinkaton",
+      "label": "두드리짱",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "fairy": "optional",
+        "steel": "optional"
+      }
+    },
+    {
+      "id": "heatran",
+      "label": "히드런",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "corviknight",
+      "label": "아머까오",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "mega_lucario_z",
+      "label": "메가루카리오Z",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "aegislash",
+      "label": "킬가르도",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "kingambit",
+      "label": "대도각참",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "scizor",
+      "label": "핫삼",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "mega_scizor",
+      "label": "메가핫삼",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "core"
+      }
+    },
+    {
+      "id": "skarmory",
+      "label": "무장조",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "extended"
+      }
+    },
+    {
+      "id": "mega_skarmory",
+      "label": "메가무장조",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "extended"
+      }
+    },
+    {
+      "id": "registeel",
+      "label": "레지스틸",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "extended"
+      }
+    },
+    {
+      "id": "empoleon",
+      "label": "엠페르트",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "extended"
+      }
+    },
+    {
+      "id": "excadrill",
+      "label": "몰드류",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "optional"
+      }
+    },
+    {
+      "id": "cobalion",
+      "label": "코바르온",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "optional"
+      }
+    },
+    {
+      "id": "orthworm",
+      "label": "꿈트렁",
+      "type": "pokemon",
+      "status": "observed",
+      "record_ids": [
+        "R-20261209-004"
+      ],
+      "discussion_priorities": {
+        "steel": "optional"
+      }
     }
   ],
   "edges": [
@@ -763,7 +1139,7 @@
       "type",
       "status",
       "record_ids",
-      "discussion_priority"
+      "discussion_priorities"
     ],
     "edge_fields": [
       "id",
@@ -802,7 +1178,15 @@
   },
   "discussion_scope": {
     "dragon": {
-      "important": [
+      "optional": [
+        "dragapult",
+        "mega_tatsugiri",
+        "regidrago",
+        "mega_dragalge"
+      ],
+      "record_id": "R-20261209-003",
+      "meaning": "사용자 지정 논의 우선순위; 채용 순위나 성능 평가 아님. 기존 두 단계는 핵심·선택으로 대응.",
+      "core": [
         "garchomp",
         "mega_garchomp_z",
         "latios",
@@ -817,14 +1201,68 @@
         "hisuian_goodra",
         "hydreigon"
       ],
-      "optional": [
-        "dragapult",
-        "mega_tatsugiri",
-        "regidrago",
-        "mega_dragalge"
+      "extended": []
+    },
+    "fairy": {
+      "record_id": "R-20261209-004",
+      "meaning": "사용자 지정 논의 우선순위; 채용 순위나 성능 평가 아님",
+      "core": [
+        "primarina",
+        "mimikyu",
+        "mega_floette",
+        "mega_clefable"
       ],
-      "record_id": "R-20261209-003",
-      "meaning": "사용자 지정 논의 우선순위; 채용 순위나 성능 평가 아님"
+      "extended": [
+        "mega_mawile",
+        "mega_meganium",
+        "alolan_ninetales",
+        "grimmsnarl",
+        "sylveon",
+        "azumarill",
+        "hatterene",
+        "mega_gardevoir"
+      ],
+      "optional": [
+        "whimsicott",
+        "tinkaton"
+      ]
+    },
+    "steel": {
+      "record_id": "R-20261209-004",
+      "meaning": "사용자 지정 논의 우선순위; 채용 순위나 성능 평가 아님",
+      "core": [
+        "mega_golisopod",
+        "heatran",
+        "archaludon",
+        "corviknight",
+        "mega_lucario",
+        "mega_lucario_z",
+        "gholdengo",
+        "mega_metagross",
+        "aegislash",
+        "mega_mawile",
+        "kingambit",
+        "hisuian_goodra",
+        "scizor",
+        "mega_scizor"
+      ],
+      "extended": [
+        "skarmory",
+        "mega_skarmory",
+        "registeel",
+        "empoleon"
+      ],
+      "optional": [
+        "excadrill",
+        "cobalion",
+        "tinkaton",
+        "orthworm"
+      ]
     }
+  },
+  "discussion_priority_labels": {
+    "core": "핵심 분석 대상",
+    "extended": "확장 분석 대상",
+    "optional": "선택 분석 대상"
   }
 }
