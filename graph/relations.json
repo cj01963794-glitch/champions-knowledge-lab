@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09",
+  "nodes": [],
+  "edges": [],
+  "schema_notes": {
+    "node_fields": [
+      "id",
+      "label",
+      "type",
+      "status",
+      "record_ids"
+    ],
+    "edge_fields": [
+      "id",
+      "source",
+      "target",
+      "relation",
+      "conditions",
+      "status",
+      "record_ids"
+    ],
+    "node_types": [
+      "pokemon",
+      "set",
+      "team",
+      "concept",
+      "hypothesis",
+      "observation"
+    ],
+    "relation_types": [
+      "favorable_matchup",
+      "unfavorable_matchup",
+      "switch_in",
+      "complements",
+      "pressures",
+      "causes",
+      "supports",
+      "contradicts"
+    ],
+    "statuses": [
+      "observed",
+      "unverified",
+      "verified",
+      "refuted",
+      "retired"
+    ]
+  }
+}
